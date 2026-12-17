@@ -1,0 +1,12 @@
+[Icon Theme]
+Name=LoginIcons-Classic
+Comment=Icons des Ubuntu-10.10-Anmeldebildschirms
+Inherits=Humanity-Classic
+Directories=apps/scalable
+
+[apps/scalable]
+MinSize=16
+Size=48
+MaxSize=256
+Context=Applications
+Type=Scalable
